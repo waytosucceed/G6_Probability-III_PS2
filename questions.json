@@ -1,0 +1,155 @@
+{
+  "heading": "G6_Probability of multiple events using tree diagrams",
+  "topics": [
+    {
+      "heading": "Probability of multiple events using tree diagrams",
+      "questions": [
+       
+   {
+  "questionNo": 1,
+  "question": "A fair die is rolled twice. What is the probability of getting an even number followed by a number greater than 4?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "6" } },
+    { "fraction": { "numerator": "1", "denominator": "4" } },
+    { "fraction": { "numerator": "1", "denominator": "3" } },
+    { "fraction": { "numerator": "1", "denominator": "9" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 2,
+  "question": "A bag contains 3 red and 2 blue balls. A ball is drawn, replaced, and drawn again. What is the probability that both balls are red?",
+  "options": [
+    { "fraction": { "numerator": "6", "denominator": "25" } },
+    { "fraction": { "numerator": "9", "denominator": "25" } },
+    { "fraction": { "numerator": "3", "denominator": "5" } },
+    { "fraction": { "numerator": "1", "denominator": "2" } }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 3,
+  "question": "A card is drawn from a standard deck and replaced. Then a second card is drawn. What is the probability that both cards are face cards (J, Q, K)?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "16" } },
+    { "fraction": { "numerator": "3", "denominator": "52" } },
+    { "fraction": { "numerator": "9", "denominator": "169" } },
+    { "fraction": { "numerator": "1", "denominator": "13" } }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 4,
+  "question": "A fair coin is tossed, then a 4-section spinner (R, B, G, Y) is spun. What is the probability of getting Head and Blue?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "8" } },
+    { "fraction": { "numerator": "1", "denominator": "4" } },
+    { "fraction": { "numerator": "1", "denominator": "2" } },
+    { "fraction": { "numerator": "1", "denominator": "6" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 5,
+  "question": "Two dice are rolled. What is the probability that the total is exactly 5?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "6" } },
+    { "fraction": { "numerator": "3", "denominator": "36" } },
+    { "fraction": { "numerator": "1", "denominator": "9" } },
+    { "fraction": { "numerator": "1", "denominator": "12" } }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 6,
+  "question": "A spinner with numbers 1 to 5 is spun twice. What is the probability that both results are odd?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "4" } },
+    { "fraction": { "numerator": "9", "denominator": "25" } },
+    { "fraction": { "numerator": "3", "denominator": "5" } },
+    { "fraction": { "numerator": "2", "denominator": "5" } }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 7,
+  "question": "A coin is tossed three times. What is the probability of getting exactly two heads?",
+  "options": [
+    { "fraction": { "numerator": "3", "denominator": "8" } },
+    { "fraction": { "numerator": "1", "denominator": "4" } },
+    { "fraction": { "numerator": "1", "denominator": "2" } },
+    { "fraction": { "numerator": "1", "denominator": "8" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 8,
+  "question": "A bag contains 5 red balls and 3 blue balls. Another bag contains 3 red balls and 5 blue balls. A ball is drawn from each bag. What is the probability of drawing a red ball from the first bag and a blue ball from the second bag?",
+  "options": [
+    { "fraction": { "numerator": "25", "denominator": "64" } },
+    { "fraction": { "numerator": "15", "denominator": "64" } },
+    { "fraction": { "numerator": "9", "denominator": "64" } },
+    { "fraction": { "numerator": "25", "denominator": "65" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 9,
+  "question": "Two cards are drawn without replacement. What is the probability that both are queens?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "221" } },
+    { "fraction": { "numerator": "1", "denominator": "169" } },
+    { "fraction": { "numerator": "3", "denominator": "221" } },
+    { "fraction": { "numerator": "1", "denominator": "13" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 10,
+  "question": "A student rolls a die, flips a coin, and spins a spinner with colors (Red, Blue). What is the probability of getting an even number, a head, and Blue?",
+  "options": [
+    { "fraction": { "numerator": "1", "denominator": "6" } },
+    { "fraction": { "numerator": "1", "denominator": "8" } },
+    { "fraction": { "numerator": "1", "denominator": "4" } },
+    { "fraction": { "numerator": "1", "denominator": "12" } }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 11,
+  "question": "Two cards are drawn one after the other from a full deck of 52 cards without replacement. What is the probability that both cards are black?",
+  "options": [
+    { "fraction": { "numerator": "25", "denominator": "102" } },
+    { "fraction": { "numerator": "13", "denominator": "51" } },
+    { "fraction": { "numerator": "1", "denominator": "2" } },
+    { "fraction": { "numerator": "26", "denominator": "51" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 12,
+  "question": "A bag contains 5 red and 3 blue marbles. Two marbles are drawn without replacement. What is the probability that both marbles are red?",
+  "options": [
+    { "fraction": { "numerator": "5", "denominator": "14" } },
+    { "fraction": { "numerator": "10", "denominator": "28" } },
+    { "fraction": { "numerator": "20", "denominator": "51" } },
+    { "fraction": { "numerator": "25", "denominator": "64" } }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 13,
+  "question": "A biased coin has an 80% chance of landing on heads. If the coin is tossed twice, what is the probability of getting exactly one head?",
+  "options": [
+    { "text": "0.16" },
+    { "text": "0.32" },
+    { "text": "0.64" },
+    { "text": "0.80" }
+  ],
+  "answer": 1
+}
+
+      ]
+    }
+  ]
+}
